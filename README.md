@@ -1,19 +1,14 @@
+
 # Hospital Management System (Spring Boot + H2)
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 202903" src="https://github.com/user-attachments/assets/2bcd4b58-6dfc-4cc7-83f3-abad7f515d3d" />
 
- OUTPUT:
- https://github.com/Jenifer-092/Hospital-Mangement/blob/main/Screenshot%202026-11-30%20202805.png
-
-
-
- https://github.com/Jenifer-092/Hospital-Mangement/blob/main/Screenshot%202026-11-30%20202816.png
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 203114" src="https://github.com/user-attachments/assets/f5d5547a-b19c-43a6-80ea-720bbfa66059" />
 
 
-
-https://github.com/Jenifer-092/Hospital-Mangement/blob/main/Screenshot%202026-11-30%20202913.png
- 
-
-https://github.com/user-attachments/assets/ccbc5f0a-4db6-443b-8da8-473522e13d07
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 141108" src="https://github.com/user-attachments/assets/a116b144-70f5-46ce-844b-15e3223bc1de" />
 
 
 
-https://github.com/user-attachments/assets/75a8e47a-0015-41ac-984d-bb6f510dc11a
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 141352" src="https://github.com/user-attachments/assets/6c4ea3c3-1e1e-4e99-81ba-2b82a2e363dc" />
+
+
