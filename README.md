@@ -32,7 +32,13 @@ Java 21 · Spring Boot 3.5.7 · Spring Web · Spring Data JPA · H2 · Maven · 
 p loads from a CDN; check your internet connection.
 
 
+
+
+
+
 <img width="1520" height="643" alt="Screenshot 2026-12-07 192352" src="https://github.com/user-attachments/assets/e75afb28-4a42-428a-a8d4-fb89ad7f4ffc" />
+
+
 
 
 
