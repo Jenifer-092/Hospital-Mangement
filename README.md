@@ -29,7 +29,7 @@ Java 21 · Spring Boot 3.5.7 · Spring Web · Spring Data JPA · H2 · Maven · 
 - Maven 3.9+ (or Eclipse's built-in Maven)
 - Internet access for the first Maven build (dependencies) and for Bootstrap (loaded from a CDN)
 
-p loads from a CDN; check your internet connection.
+
 
 
 
