@@ -287,8 +287,41 @@
                 <div class="col-md-2"><label class="form-label" for="eIdDisplay">Patient ID</label><input type="text" class="form-control id-readonly" id="eIdDisplay" readonly></div>
                 <div class="col-md-5"><label class="form-label" for="eName">Patient Name</label><input type="text" class="form-control" id="eName" maxlength="100" autocomplete="off"><div class="invalid-feedback" id="eNameWarn"></div></div>
                 <div class="col-md-2"><label class="form-label" for="eAge">Age</label><input type="number" class="form-control" id="eAge" min="0" max="120" step="1" inputmode="numeric"><div class="invalid-feedback" id="eAgeWarn"></div></div>
-                <div class="col-md-3"><label class="form-label" for="eGender">Gender</label>
-                    <select class="form-select" id="eGender"><option value="">Select...</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+                <div class="col-md-3">
+    <label class="form-label">Gender</label>
+
+    <div>
+        <div class="form-check">
+            <input class="form-check-input"
+                   type="radio"
+                   name="eGender"
+                   id="eGenderMale"
+                   value="Male">
+            <label class="form-check-label"
+                   for="eGenderMale">Male</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input"
+                   type="radio"
+                   name="eGender"
+                   id="eGenderFemale"
+                   value="Female">
+            <label class="form-check-label"
+                   for="eGenderFemale">Female</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input"
+                   type="radio"
+                   name="eGender"
+                   id="eGenderOther"
+                   value="Other">
+            <label class="form-check-label"
+                   for="eGenderOther">Other</label>
+        </div>
+    </div>
+</div>
                 <div class="col-md-4"><label class="form-label" for="eDate">Admission Date</label><input type="date" class="form-control" id="eDate"></div>
                 <div class="col-md-4"><label class="form-label" for="eAilment">Disease / Ailment</label>
                     <select class="form-select" id="eAilment">
