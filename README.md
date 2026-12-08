@@ -5,7 +5,7 @@ A beginner-friendly full-stack web application for managing hospital patient rec
 Backend: Spring Boot REST API with an embedded, **persistent H2 file database** (no MySQL or other install needed).
 Frontend: HTML, CSS, Bootstrap 5 and vanilla JavaScript using the Fetch API.
 
-project live link:https://hospital-management-production-8886f40c.up.railway.app/#dashboard
+project live link:https://hospital-management-production-8886f40c.up.railway.app
 
 
 
