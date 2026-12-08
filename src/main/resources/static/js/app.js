@@ -385,7 +385,9 @@ function readForm(prefix) {
         patient: {
             patientName: $(ids.name).value.trim(),
             age: $(ids.age).value === '' ? '' : Number($(ids.age).value),
-            gender: $(ids.gender).value,
+			gender: document.querySelector(
+			    `input[name="${ids.gender}"]:checked`
+			)?.value || '',
             admissionDate: $(ids.date).value,
             ailment: disease.value,
             assignedDoctor: $(ids.doctor).value.trim()
@@ -438,7 +440,9 @@ async function openEdit(id) {
     $('editIdLabel').textContent = `(ID ${p.patientId})`;
     $('eName').value = p.patientName;
     $('eAge').value = p.age;
-    $('eGender').value = p.gender;
+	document.querySelectorAll('input[name="eGender"]').forEach(radio => {
+	    radio.checked = radio.value === p.gender;
+	});
     $('eDate').value = p.admissionDate;
     populateDiseaseSelect($('eAilment'), [], 'Other (Custom)');
     setDiseaseControl('eAilment', 'eAilmentOtherWrap', 'eAilmentOther', p.ailment);
