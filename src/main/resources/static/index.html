@@ -133,10 +133,29 @@
                                     <input type="text" class="form-control" id="pName" maxlength="100" placeholder="Full name (letters only)" autocomplete="off"><div class="invalid-feedback" id="pNameWarn"></div></div>
                                 <div class="col-md-3"><label class="form-label" for="pAge">Age</label>
                                     <input type="number" class="form-control" id="pAge" min="0" max="120" step="1" inputmode="numeric" placeholder="0 - 120"><div class="invalid-feedback" id="pAgeWarn"></div></div>
-                                <div class="col-md-3"><label class="form-label" for="pGender">Gender</label>
-                                    <select class="form-select" id="pGender">
-                                        <option value="">Select...</option><option>Male</option><option>Female</option><option>Other</option>
-                                    </select></div>
+                                <div class="col-md-3">
+    <label class="form-label">Gender</label>
+
+    <div>
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio"
+                   name="pGender" id="pGenderMale" value="Male">
+            <label class="form-check-label" for="pGenderMale">Male</label>
+        </div>
+
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio"
+                   name="pGender" id="pGenderFemale" value="Female">
+            <label class="form-check-label" for="pGenderFemale">Female</label>
+        </div>
+
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio"
+                   name="pGender" id="pGenderOther" value="Other">
+            <label class="form-check-label" for="pGenderOther">Other</label>
+        </div>
+    </div>
+</div>
                                 <div class="col-md-4"><label class="form-label" for="pDate">Admission Date</label>
                                     <input type="date" class="form-control" id="pDate"></div>
                                 <div class="col-md-4"><label class="form-label" for="pAilment">Disease / Ailment</label>
