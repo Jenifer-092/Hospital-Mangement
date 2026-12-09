@@ -48,7 +48,7 @@ JDK 21 – Check using java -version.
 Maven 3.9+ – Alternatively, use Eclipse's built-in Maven.
 Internet connection – Required for the initial Maven dependency download and Bootstrap resources loaded through a CDN.
 📂 Project Structure
-text
+
 hospital-management-system/
 │
 ├── src/
