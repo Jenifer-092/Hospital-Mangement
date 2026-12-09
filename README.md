@@ -53,8 +53,10 @@ Internet connection – Required for the initial Maven dependency download and B
 hospital-management-system
 |
 |-- src
+
 |   |
 |   |-- main
+
 |   |   |
 |   |   |-- java
 |   |   |   |
