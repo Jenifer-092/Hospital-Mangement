@@ -41,6 +41,32 @@ JUnit 5	Backend testing
 - Internet access for the first Maven build (dependencies) and for Bootstrap (loaded from a CDN)
 
 
+ ## hospital-management-system/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── hospital/
+│   │   │           ├── controller/
+│   │   │           ├── service/
+│   │   │           ├── repository/
+│   │   │           ├── model/
+│   │   │           └── HospitalApplication.java
+│   │   │
+│   │   └── resources/
+│   │       ├── static/
+│   │       │   ├── index.html
+│   │       │   ├── css/
+│   │       │   └── js/
+│   │       │
+│   │       └── application.properties
+│   │
+│   └── test/
+│       └── java/
+│
+├── pom.xml
+└── README.md
 
 
 
