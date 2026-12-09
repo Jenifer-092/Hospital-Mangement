@@ -80,15 +80,15 @@ hospital-management-system/
 
 The application uses Spring Boot REST APIs to perform patient management and reporting operations.
 
-HTTP Method	Endpoint	Description
-GET	/api/patients	Retrieve all patient records
-GET	/api/patients/{id}	Retrieve a patient by Patient ID
-POST	/api/patients	Add a new patient
-PUT	/api/patients/{id}	Update existing patient details
-DELETE	/api/patients/{id}	Delete a patient record
-GET	/api/patients/search	Search and filter patient records
-GET	/api/reports/doctor-wise	Retrieve doctor-wise patient counts
-
+| HTTP Method | Endpoint | Description |
+|-------------|----------|-------------|
+| GET | `/api/patients` | Retrieve all patient records |
+| GET | `/api/patients/{id}` | Retrieve a patient by Patient ID |
+| POST | `/api/patients` | Add a new patient |
+| PUT | `/api/patients/{id}` | Update existing patient details |
+| DELETE | `/api/patients/{id}` | Delete a patient record |
+| GET | `/api/patients/search` | Search and filter patient records |
+| GET | `/api/reports/doctor-wise` | Retrieve doctor-wise patient counts |
 Note: These endpoints represent the documented API design. Verify the exact endpoint paths and request parameters against your backend controller classes.
 
 
