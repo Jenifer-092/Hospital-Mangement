@@ -1,27 +1,32 @@
-# Hospital Management System (Spring Boot + H2)
 
-## Project Overview
+🏥 Hospital Management System (Spring Boot + H2)
+📌 Project Overview
+
 A beginner-friendly full-stack web application for managing hospital patient records.
-Backend: Spring Boot REST API with an embedded, **persistent H2 file database** (no MySQL or other install needed).
-Frontend: HTML, CSS, Bootstrap 5 and vanilla JavaScript using the Fetch API.
+
+Backend: Spring Boot REST API with an embedded, persistent H2 file database (no MySQL or other database installation required).
+Frontend: HTML, CSS, Bootstrap 5, and Vanilla JavaScript using the Fetch API.
 
 project live link: https://hospital-mangement-o0tq.onrender.com/#dashboard
 
-
-
-## Features
-- Add, view, update and delete patients (no page refresh) with auto-generated `PatientID`
-- Doctor selection dropdown across Add Patient, Edit Patient, and Reports
-- Disease / Ailment dropdown with an **Other** option to enter a custom disease name when not listed
-- Search patient by Patient ID (with strict positive integer validation)
-- Filter by admission date range
-- Search by disease / ailment (dropdown or custom keyword, case-insensitive)
-- Search by assigned doctor (dropdown, case-insensitive)
-- Doctor-wise patient count
-- Dashboard: Total Patients, Admitted Today, Number of Doctors, Recent Admissions
-- Backend and frontend validation with clear messages
-
-## Technology	Purpose
+✨ Features
+Add, view, update, and delete patient records without refreshing the page.
+Automatically generated unique PatientID.
+Doctor selection dropdown across Add Patient, Edit Patient, and Reports.
+Disease / Ailment dropdown with an Other option to enter a custom disease name.
+Search patients by Patient ID with strict positive integer validation.
+Filter patients by admission date range.
+Search by disease / ailment using dropdown selection or custom keywords (case-insensitive).
+Search patients by assigned doctor (case-insensitive).
+Doctor-wise patient count and reporting.
+Dashboard displaying:
+Total Patients
+Admitted Today
+Number of Doctors
+Recent Admissions
+Frontend and backend validation with clear success and error messages.
+🛠️ Technologies Used
+Technology	Purpose
 Java 21	Backend programming
 Spring Boot 3.5.7	Backend application framework
 Spring Web	REST API development
@@ -34,14 +39,16 @@ Bootstrap 5	Responsive user interface
 JavaScript	Frontend functionality
 Fetch API	Frontend-backend communication
 JUnit 5	Backend testing
+💻 Java Requirements
 
-## Java Requirements
-- JDK 21 (check with `java -version`)
-- Maven 3.9+ (or Eclipse's built-in Maven)
-- Internet access for the first Maven build (dependencies) and for Bootstrap (loaded from a CDN)
+Before running the project, make sure you have the following installed:
 
-
- ## hospital-management-system/
+JDK 21 – Check using java -version.
+Maven 3.9+ – Alternatively, use Eclipse's built-in Maven.
+Internet connection – Required for the initial Maven dependency download and Bootstrap resources loaded through a CDN.
+📂 Project Structure
+text
+hospital-management-system/
 │
 ├── src/
 │   ├── main/
@@ -68,16 +75,52 @@ JUnit 5	Backend testing
 ├── pom.xml
 └── README.md
 
-## REST API Endpoints
+🔗 REST API Endpoints
+
+The application uses Spring Boot REST APIs to perform patient management and reporting operations.
 
 HTTP Method	Endpoint	Description
-GET	/api/patients	Retrieve all patients
-GET	/api/patients/{id}	Retrieve patient by ID
+GET	/api/patients	Retrieve all patient records
+GET	/api/patients/{id}	Retrieve a patient by Patient ID
 POST	/api/patients	Add a new patient
-PUT	/api/patients/{id}	Update patient details
-DELETE	/api/patients/{id}	Delete a patient
-GET	/api/patients/search	Search and filter patients
+PUT	/api/patients/{id}	Update existing patient details
+DELETE	/api/patients/{id}	Delete a patient record
+GET	/api/patients/search	Search and filter patient records
 GET	/api/reports/doctor-wise	Retrieve doctor-wise patient counts
+
+Note: These endpoints represent the documented API design. Verify the exact endpoint paths and request parameters against your backend controller classes.
+
+
+
+🗄️ Database Information
+
+This project uses an embedded H2 file-based database with Spring Data JPA.
+
+Advantages of H2 Database
+No separate database installation required.
+Lightweight and beginner-friendly.
+Easy integration with Spring Boot.
+Supports SQL and JPA operations.
+File-based storage supports data persistence across application restarts when correctly configured.
+🧪 Testing
+
+JUnit 5 is used for backend testing.
+
+Run the tests using:
+
+bash
+mvn test
+
+🔮 Future Enhancements
+User authentication and login system.
+Role-based access for Admin, Doctors, and Receptionists.
+Doctor appointment scheduling.
+Patient billing and payment management.
+Prescription management.
+Patient discharge management.
+PDF report generation.
+Email and SMS notifications.
+Advanced dashboard analytics.
 
 
 
