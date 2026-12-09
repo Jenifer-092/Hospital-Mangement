@@ -47,62 +47,42 @@ Before running the project, make sure you have the following installed:
 JDK 21 – Check using java -version.
 Maven 3.9+ – Alternatively, use Eclipse's built-in Maven.
 Internet connection – Required for the initial Maven dependency download and Bootstrap resources loaded through a CDN.
-📂 Project Structure
 
+## 📁 Project Structure
 
-
+```text
 hospital-management-system/
-│
 ├── src/
-│   │
 │   ├── main/
-│   │   │
 │   │   ├── java/
-│   │   │   │
 │   │   │   └── com/
-│   │   │       │
 │   │   │       └── hospital/
-│   │   │           │
 │   │   │           ├── HospitalApplication.java
-│   │   │           │
 │   │   │           ├── controller/
 │   │   │           │   └── PatientController.java
-│   │   │           │
 │   │   │           ├── service/
 │   │   │           │   └── PatientService.java
-│   │   │           │
 │   │   │           ├── repository/
 │   │   │           │   └── PatientRepository.java
-│   │   │           │
 │   │   │           └── model/
 │   │   │               └── Patient.java
-│   │   │
 │   │   └── resources/
-│   │       │
 │   │       ├── static/
-│   │       │   │
 │   │       │   ├── index.html
-│   │       │   │
 │   │       │   ├── css/
 │   │       │   │   └── style.css
-│   │       │   │
 │   │       │   └── js/
 │   │       │       └── script.js
-│   │       │
 │   │       └── application.properties
-│   │
 │   └── test/
-│       │
 │       └── java/
-│           │
 │           └── com/
-│               │
 │               └── hospital/
 │                   └── HospitalApplicationTests.java
-│
 ├── pom.xml
-│
 └── README.md
+```
+
 
 
 
