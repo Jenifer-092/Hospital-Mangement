@@ -21,8 +21,19 @@ project live link: https://hospital-mangement-o0tq.onrender.com/#dashboard
 - Dashboard: Total Patients, Admitted Today, Number of Doctors, Recent Admissions
 - Backend and frontend validation with clear messages
 
-## Technologies
-Java 21 · Spring Boot 3.5.7 · Spring Web · Spring Data JPA · H2 · Maven · HTML5 · CSS3 · Bootstrap 5 · JavaScript (Fetch API) · JUnit 5
+## Technology	Purpose
+Java 21	Backend programming
+Spring Boot 3.5.7	Backend application framework
+Spring Web	REST API development
+Spring Data JPA	Database operations
+H2 Database	Embedded persistent database
+Maven 3.9+	Dependency and build management
+HTML5	Frontend structure
+CSS3	Frontend styling
+Bootstrap 5	Responsive user interface
+JavaScript	Frontend functionality
+Fetch API	Frontend-backend communication
+JUnit 5	Backend testing
 
 ## Java Requirements
 - JDK 21 (check with `java -version`)
