@@ -52,28 +52,48 @@ Internet connection – Required for the initial Maven dependency download and B
 hospital-management-system/
 │
 ├── src/
+│   │
 │   ├── main/
+│   │   │
 │   │   ├── java/
 │   │   │   └── com/
 │   │   │       └── hospital/
+│   │   │           │
+│   │   │           ├── HospitalApplication.java
+│   │   │           │
 │   │   │           ├── controller/
+│   │   │           │   └── PatientController.java
+│   │   │           │
 │   │   │           ├── service/
+│   │   │           │   └── PatientService.java
+│   │   │           │
 │   │   │           ├── repository/
-│   │   │           ├── model/
-│   │   │           └── HospitalApplication.java
+│   │   │           │   └── PatientRepository.java
+│   │   │           │
+│   │   │           └── model/
+│   │   │               └── Patient.java
 │   │   │
 │   │   └── resources/
+│   │       │
 │   │       ├── static/
 │   │       │   ├── index.html
+│   │       │   │
 │   │       │   ├── css/
+│   │       │   │   └── style.css
+│   │       │   │
 │   │       │   └── js/
+│   │       │       └── script.js
 │   │       │
 │   │       └── application.properties
 │   │
 │   └── test/
 │       └── java/
+│           └── com/
+│               └── hospital/
+│                   └── HospitalApplicationTests.java
 │
 ├── pom.xml
+│
 └── README.md
 
 🔗 REST API Endpoints
