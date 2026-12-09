@@ -1,6 +1,7 @@
 
-🏥 Hospital Management System (Spring Boot + H2)
-📌 Project Overview
+## 🏥 Hospital Management System (Spring Boot + H2)
+
+##📌 Project Overview
 
 A beginner-friendly full-stack web application for managing hospital patient records.
 
