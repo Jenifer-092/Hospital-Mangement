@@ -68,7 +68,16 @@ JUnit 5	Backend testing
 ├── pom.xml
 └── README.md
 
+## REST API Endpoints
 
+HTTP Method	Endpoint	Description
+GET	/api/patients	Retrieve all patients
+GET	/api/patients/{id}	Retrieve patient by ID
+POST	/api/patients	Add a new patient
+PUT	/api/patients/{id}	Update patient details
+DELETE	/api/patients/{id}	Delete a patient
+GET	/api/patients/search	Search and filter patients
+GET	/api/reports/doctor-wise	Retrieve doctor-wise patient counts
 
 
 
