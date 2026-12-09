@@ -51,33 +51,57 @@ Internet connection – Required for the initial Maven dependency download and B
 
 
 hospital-management-system
+
 |
+
 |-- src
 
 |   |
+
 |   |-- main
 
 |   |   |
+
 |   |   |-- java
+
 |   |   |   |
+
 |   |   |   |-- com
+
 |   |   |       |
+
 |   |   |       |-- hospital
+
 |   |   |           |
+
 |   |   |           |-- HospitalApplication.java
+
 |   |   |           |
+
 |   |   |           |-- controller
+
 |   |   |           |   |-- PatientController.java
+
 |   |   |           |
+
 |   |   |           |-- service
+
 |   |   |           |   |-- PatientService.java
+
 |   |   |           |
+
 |   |   |           |-- repository
+
 |   |   |           |   |-- PatientRepository.java
+
 |   |   |           |
+
 |   |   |           |-- model
+
 |   |   |               |-- Patient.java
+
 |   |   |
+
 |   |   |-- resources
 |   |       |
 |   |       |-- static
